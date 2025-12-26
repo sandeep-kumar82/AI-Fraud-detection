@@ -1,4 +1,4 @@
-# Credit Card Fraud Detection Project
+import streamlit as st# Credit Card Fraud Detection Project
 
 This project uses Machine Learning models to detect fraudulent credit card transactions. The aim is to accurately classify transactions as fraudulent or legitimate using supervised learning techniques.
 
